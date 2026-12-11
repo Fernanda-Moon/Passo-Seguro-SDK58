@@ -23,6 +23,11 @@
     "plugins": [
       "expo-secure-store",
       "expo-font"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "28729a02-cd18-4c08-993f-ae5484926a8a"
+      }
+    }
   }
 }
