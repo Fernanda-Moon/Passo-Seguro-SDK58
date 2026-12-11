@@ -6,7 +6,7 @@ const TOKEN_KEY = 'passo_token';
 
 // InstÃ¢ncia principal da API
 export const api = axios.create({
-  baseURL: 'http://192.168.0.4:3333/api',
+  baseURL: 'http://10.5.2.65:3333/api',
   timeout: 15000,
   headers: {
     'Content-Type': 'application/json',
